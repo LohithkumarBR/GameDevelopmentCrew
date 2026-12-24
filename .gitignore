@@ -1,0 +1,42 @@
+# Node.js dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Testing
+coverage/
+.pytest_cache/
+
+# Production
+build/
+dist/
+
+# IDE
+.idea/
+.vscode/
+.eslintcache
+
+# Misc
+.DS_Store
+.results
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Generated files
+*.egg-info/
