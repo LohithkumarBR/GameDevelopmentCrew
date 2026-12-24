@@ -1,4 +1,4 @@
-﻿**# GameDevelopmentCrew**
+## GameDevelopmentCrew
 ## Overview
 
 This project generates game code using an AI-powered application. The generated code is then used to run the game through `game.py`.
